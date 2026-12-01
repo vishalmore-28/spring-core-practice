@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Task 1: Employee Bean -->
+    <bean id="task1" class="com.NIT.LabTask1.model.Employee">
+        <property name="employeeId" value="101"/>
+        <property name="employeeName" value="Vishal"/>
+        <property name="department" value="IT"/>
+    </bean>
+
+    <!-- Task 2: Student Bean -->
+    <bean id="task2" class="com.NIT.LabTask1.model.Student">
+        <property name="rollNo" value="101"/>
+        <property name="name" value="Vishal"/>
+        <property name="course" value="IT"/>
+    </bean>
+
+    <!-- Task 3: Product Bean -->
+    <bean id="task3" class="com.NIT.LabTask1.model.Product">
+        <property name="productId" value="12"/>
+        <property name="productName" value="Mobile"/>
+        <property name="price" value="12500"/>
+    </bean>
+
+    <!-- Task 4: Bank Bean -->
+    <bean id="task4" class="com.NIT.LabTask1.model.Bank">
+        <property name="accountNumber" value="880684742738"/>
+        <property name="customerName" value="Vishal"/>
+        <property name="balance" value="12500.0"/>
+    </bean>
+
+    <!-- Task 5: Mobile Bean -->
+    <bean id="task5" class="com.NIT.LabTask1.model.Mobile">
+        <property name="mobileId" value="321"/>
+        <property name="brand" value="Samsung"/>
+        <property name="price" value="125000.0"/>
+    </bean>
+
+</beans>
