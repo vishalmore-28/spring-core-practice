@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Question 1: Employee Bean (Constructor Injection) -->
+    <bean id="Question1" class="com.NIT.LabTask2.model.Employee">
+        <constructor-arg name="employeeId" value="101"/>
+        <constructor-arg name="employeeName" value="Vishal"/>
+        <constructor-arg name="salary" value="25900"/>
+    </bean>
+
+    <!-- Question 2: Book Bean (Constructor Injection) -->
+    <bean id="Question2" class="com.NIT.LabTask2.model.Book">
+        <constructor-arg name="bookId" value="102"/>
+        <constructor-arg name="bookName" value="Can't Hurt Me"/>
+        <constructor-arg name="author" value="David Goggins"/>
+    </bean>
+
+    <!-- Question 3: Car Bean (Constructor Injection) -->
+    <bean id="Question3" class="com.NIT.LabTask2.model.Car">
+        <constructor-arg name="carId" value="1001"/>
+        <constructor-arg name="model" value="Scorpio"/>
+        <constructor-arg name="price" value="2000000"/>
+    </bean>
+
+    <!-- Question 4: BankAccount Bean (Constructor Injection) -->
+    <bean id="Question4" class="com.NIT.LabTask2.model.BankAccount">
+        <constructor-arg name="accountNumber" value="1234"/>
+        <constructor-arg name="customerName" value="Vishal"/>
+        <constructor-arg name="balance" value="1234"/>
+    </bean>
+
+    <!-- Question 5: Mobile Bean (Constructor Injection) -->
+    <bean id="Question5" class="com.NIT.LabTask2.model.Mobile">
+        <constructor-arg name="mobileId" value="1234"/>
+        <constructor-arg name="brand" value="Samsung"/>
+        <constructor-arg name="price" value="125000"/>
+    </bean>
+
+</beans>

@@ -6,3 +6,4 @@ A structured collection of Spring Core labs, IoC container exercises, dependency
 | Day | Project | Topic |
 | --- | --- | --- |
 | Day 01 | [LabTask1](./LabTask1) | Spring Core XML Setter Injection & Bean Validation |
+| Day 02 | [LabTask2](./LabTask2) | Spring Core XML Constructor Injection & Immutable Domain Models |
