@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Question 1: BankCustomer (Constructor + Setter Injection) -->
+    <bean id="BankCustomer" class="com.NIT.LabTask3.model.BankCustomer">
+        <constructor-arg name="customerId" value="212"/>
+        <constructor-arg name="customerName" value="Vishal"/>
+        <property name="accountType" value="Savings"/>
+        <property name="branchName" value="HDFC"/>
+    </bean>
+
+    <!-- Question 2: Doctor (Constructor + Setter Injection) -->
+    <bean id="Doctor" class="com.NIT.LabTask3.model.Doctor">
+        <constructor-arg name="doctorId" value="101"/>
+        <constructor-arg name="doctorName" value="Dr. Sharma"/>
+        <property name="specialization" value="Eye Specialist"/>
+        <property name="hospitalName" value="ABC Hospital"/>
+    </bean>
+
+    <!-- Question 3: Product (Constructor + Setter Injection) -->
+    <bean id="Product" class="com.NIT.LabTask3.model.Product">
+        <constructor-arg name="productId" value="111"/>
+        <constructor-arg name="productName" value="Mobile"/>
+        <property name="category" value="Electronics"/>
+        <property name="price" value="125000"/>
+        <property name="brand" value="Samsung"/>
+    </bean>
+
+    <!-- Question 4: Student (Constructor + Setter Injection) -->
+    <bean id="Student" class="com.NIT.LabTask3.model.Student">
+        <constructor-arg name="studentId" value="1232"/>
+        <constructor-arg name="studentName" value="Vishal"/>
+        <property name="course" value="Computer Science"/>
+        <property name="universityName" value="BAMU"/>
+        <property name="city" value="Hyderabad"/>
+    </bean>
+
+    <!-- Question 5: MovieBooking (Constructor + Setter Injection) -->
+    <bean id="MovieBooking" class="com.NIT.LabTask3.model.MovieBooking">
+        <constructor-arg name="bookingId" value="111"/>
+        <constructor-arg name="movieName" value="RRR"/>
+        <property name="theaterName" value="IMAX"/>
+        <property name="seatNumber" value="23"/>
+        <property name="showTime" value="12:30AM"/>
+    </bean>
+
+</beans>
