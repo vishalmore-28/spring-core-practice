@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Question 1: autowire="byName" (Department -> Employee) -->
+    <bean id="department" class="com.NIT.LabTask4.model.Department">
+        <property name="departmentId" value="101"/>
+        <property name="departmentName" value="Java Development"/>
+    </bean>
+    <bean id="Employee" class="com.NIT.LabTask4.model.Employee" autowire="byName">
+        <property name="employeeId" value="1"/>
+        <property name="employeeName" value="Vishal"/>
+    </bean>
+
+    <!-- Question 2: autowire="byType" (Payment -> Order) -->
+    <bean id="payment" class="com.NIT.LabTask4.model.Payment">
+        <property name="paymentId" value="ABC123"/>
+        <property name="paymentMode" value="UPI"/>
+    </bean>
+    <bean id="order" class="com.NIT.LabTask4.model.Order" autowire="byType">
+        <property name="orderId" value="aw121"/>
+        <property name="productName" value="Mobile"/>
+    </bean>
+
+    <!-- Question 3: autowire="byName" (Course -> Student) -->
+    <bean id="course" class="com.NIT.LabTask4.model.Course">
+        <property name="courseId" value="2323"/>
+        <property name="courseName" value="CSE"/>
+    </bean>
+    <bean id="Student" class="com.NIT.LabTask4.model.Student" autowire="byName">
+        <property name="studentId" value="121"/>
+        <property name="studentName" value="Vishal"/>
+    </bean>
+
+    <!-- Question 4: autowire="byType" (Doctor -> Hospital) -->
+    <bean id="doctor" class="com.NIT.LabTask4.model.Doctor">
+        <property name="doctorId" value="121"/>
+        <property name="doctorName" value="Dr. Sharma"/>
+        <property name="specialization" value="Eye Specialist"/>
+    </bean>
+    <bean id="hospital" class="com.NIT.LabTask4.model.Hospital" autowire="byType">
+        <property name="hospitalName" value="ABC Hospital"/>
+        <property name="patientName" value="Vishal"/>
+    </bean>
+
+    <!-- Question 5: autowire="byName" (Processor -> Laptop) -->
+    <bean id="processor" class="com.NIT.LabTask4.model.Processor">
+        <property name="processorId" value="123"/>
+        <property name="processorName" value="i5"/>
+        <property name="generation" value="11th"/>
+    </bean>
+    <bean id="Laptop" class="com.NIT.LabTask4.model.Laptop" autowire="byName">
+        <property name="laptopId" value="3212"/>
+        <property name="brand" value="HP"/>
+    </bean>
+
+</beans>
