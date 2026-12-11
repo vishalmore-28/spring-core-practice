@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Question 1: autowire="byType" (Doctor -> Hospital) -->
+    <bean id="Doctor" class="com.NIT.LabTask5.model.Doctor">
+        <property name="doctorName" value="Dr. Sharma"/>
+        <property name="specialization" value="ENT"/>
+    </bean>
+    <bean id="Hospital" class="com.NIT.LabTask5.model.Hospital" autowire="byType">
+        <property name="hospitalName" value="ABC Hospital"/>
+    </bean>
+
+    <!-- Question 2: autowire="byName" (Payment -> Order) -->
+    <bean id="payment" class="com.NIT.LabTask5.model.Payment">
+        <property name="paymentId" value="ABC123"/>
+        <property name="paymentMode" value="UPI"/>
+    </bean>
+    <bean id="Order" class="com.NIT.LabTask5.model.Order" autowire="byName">
+        <property name="orderId" value="XYZ123"/>
+        <property name="productName" value="Mobile"/>
+    </bean>
+
+    <!-- Question 3: autowire="byType" (Teacher -> SchoolClass) -->
+    <bean id="teacher" class="com.NIT.LabTask5.model.Teacher">
+        <property name="teacherName" value="Ravi Sir"/>
+        <property name="subject" value="Core Java"/>
+    </bean>
+    <bean id="SchoolClass" class="com.NIT.LabTask5.model.SchoolClass" autowire="byType">
+        <property name="className" value="Java 56"/>
+        <property name="section" value="J56"/>
+    </bean>
+
+    <!-- Question 4: autowire="byName" (DeliveryPartner -> FoodOrder) -->
+    <bean id="deliveryPartner" class="com.NIT.LabTask5.model.DeliveryPartner">
+        <property name="partnerId" value="DP123"/>
+        <property name="partnerName" value="Arun"/>
+    </bean>
+    <bean id="FoodOrder" class="com.NIT.LabTask5.model.FoodOrder" autowire="byName">
+        <property name="orderId" value="FO56"/>
+        <property name="foodName" value="Veg Biryani"/>
+    </bean>
+
+    <!-- Question 5: autowire="byType" (Customer -> BankAccount) -->
+    <bean id="customer" class="com.NIT.LabTask5.model.Customer">
+        <property name="customerId" value="CUST123"/>
+        <property name="customerName" value="Arun"/>
+    </bean>
+    <bean id="BankAccount" class="com.NIT.LabTask5.model.BankAccount" autowire="byType">
+        <property name="accountNumber" value="2340284"/>
+        <property name="accountType" value="Savings"/>
+    </bean>
+</beans>

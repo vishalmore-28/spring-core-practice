@@ -10,3 +10,4 @@ A structured collection of Spring Core labs, IoC container exercises, dependency
 | Day 03 | [SpringCoreDemo](./SpringCoreDemo) | Spring Core XML Bean Wiring & Container Lifecycle Demo |
 | Day 04 | [LabTask3](./LabTask3) | Spring Core Hybrid Constructor & Setter Injection |
 | Day 05 | [LabTask4](./LabTask4) | Spring Core XML Autowiring (`byName` & `byType`) |
+| Day 06 | [LabTask5](./LabTask5) | Spring Core XML Autowiring (`byType` & `byName`) & Collaborator Validation |
