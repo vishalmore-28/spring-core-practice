@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Question 1: BankAccount (singleton) & Transaction (prototype) -->
+    <bean id="bankAccount" class="com.NIT.LabTask9.model.BankAccount" scope="singleton">
+        <property name="accountNumber" value="1238373"/>
+        <property name="accountHolderName" value="Vishal"/>
+        <property name="balance" value="1373.23"/>
+    </bean>
+
+    <bean id="transaction" class="com.NIT.LabTask9.model.Transaction" scope="prototype">
+        <property name="transactionId" value="TXN123"/>
+        <property name="transactionType" value="Savings"/>
+        <property name="amount" value="123.3"/>
+    </bean>
+
+    <!-- Question 2: ShoppingCart (singleton) & ProductOrder (prototype) -->
+    <bean id="shoppingCart" class="com.NIT.LabTask9.model.ShoppingCart" scope="singleton">
+        <property name="cartId" value="CART8373"/>
+        <property name="customerName" value="Vishal"/>
+        <property name="totalAmount" value="1373.23"/>
+    </bean>
+
+    <bean id="productOrder" class="com.NIT.LabTask9.model.ProductOrder" scope="prototype">
+        <property name="orderId" value="PO123"/>
+        <property name="productName" value="Mobile"/>
+        <property name="quantity" value="2"/>
+        <property name="price" value="25000.0"/>
+    </bean>
+
+    <!-- Question 3: Hospital (singleton) & Appointment (prototype) -->
+    <bean id="hospital" class="com.NIT.LabTask9.model.Hospital" scope="singleton">
+        <property name="hospitalId" value="HOSP8373"/>
+        <property name="hospitalName" value="Pristyn Care"/>
+        <property name="location" value="Hyderabad"/>
+    </bean>
+
+    <bean id="appointment" class="com.NIT.LabTask9.model.Appointment" scope="prototype">
+        <property name="appointmentId" value="APT123"/>
+        <property name="patientName" value="Vishal"/>
+        <property name="doctorName" value="Dr. Sharma"/>
+        <property name="appointmentTime" value="12:30"/>
+    </bean>
+
+    <!-- Question 4: Restaurant (singleton) & FoodOrder (prototype) -->
+    <bean id="restaurant" class="com.NIT.LabTask9.model.Restaurant" scope="singleton">
+        <property name="restaurantId" value="REST8373"/>
+        <property name="restaurantName" value="Taza Kitchen"/>
+        <property name="location" value="Hyderabad"/>
+        <property name="rating" value="5"/>
+    </bean>
+
+    <bean id="foodOrder" class="com.NIT.LabTask9.model.FoodOrder" scope="prototype">
+        <property name="orderId" value="FO123"/>
+        <property name="customerName" value="Vishal"/>
+        <property name="foodName" value="Paneer"/>
+        <property name="quantity" value="1 Plate"/>
+        <property name="totalPrice" value="200.0"/>
+    </bean>
+
+    <!-- Question 5: Company (singleton) & EmployeeProject (prototype) -->
+    <bean id="company" class="com.NIT.LabTask9.model.Company" scope="singleton">
+        <property name="companyId" value="COMP8373"/>
+        <property name="companyName" value="TechNova"/>
+        <property name="location" value="Hyderabad"/>
+    </bean>
+
+    <bean id="employeeProject" class="com.NIT.LabTask9.model.EmployeeProject" scope="prototype">
+        <property name="projectId" value="PRJ123"/>
+        <property name="projectName" value="AI App"/>
+        <property name="employeeName" value="Vishal"/>
+        <property name="duration" value="1 year"/>
+    </bean>
+</beans>

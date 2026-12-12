@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+           http://www.springframework.org/schema/beans
+           https://www.springframework.org/schema/beans/spring-beans.xsd
+           http://www.springframework.org/schema/context
+           https://www.springframework.org/schema/context/spring-context.xsd">
+
+    <context:annotation-config/>
+
+    <!-- Question 1: PaymentService -->
+    <bean id="creditCardPayment" class="com.NIT.LabTask12.service.CreditCardPayment"/>
+    <bean id="upiPayment" class="com.NIT.LabTask12.service.UpiPayment"/>
+    <bean id="orderService" class="com.NIT.LabTask12.manager.OrderService"/>
+
+    <!-- Question 2: NotificationService -->
+    <bean id="pushNotification" class="com.NIT.LabTask12.service.PushNotification"/>
+    <bean id="smsNotification" class="com.NIT.LabTask12.service.SmsNotification"/>
+    <bean id="emailNotification" class="com.NIT.LabTask12.service.EmailNotification"/>
+    <bean id="notificationManager" class="com.NIT.LabTask12.manager.NotificationManager"/>
+
+    <!-- Question 3: DeliveryService -->
+    <bean id="bikeDelivery" class="com.NIT.LabTask12.service.BikeDelivery"/>
+    <bean id="truckDelivery" class="com.NIT.LabTask12.service.TruckDelivery"/>
+    <bean id="droneDelivery" class="com.NIT.LabTask12.service.DroneDelivery"/>
+    <bean id="deliveryManager" class="com.NIT.LabTask12.manager.DeliveryManager"/>
+
+    <!-- Question 4: ReportGenerator -->
+    <bean id="pdfReportGenerator" class="com.NIT.LabTask12.service.PdfReportGenerator"/>
+    <bean id="excelReportGenerator" class="com.NIT.LabTask12.service.ExcelReportGenerator"/>
+    <bean id="htmlReportGenerator" class="com.NIT.LabTask12.service.HtmlReportGenerator"/>
+    <bean id="reportService" class="com.NIT.LabTask12.manager.ReportService"/>
+
+    <!-- Question 5: FoodDeliveryService -->
+    <bean id="swiggyDelivery" class="com.NIT.LabTask12.service.SwiggyDelivery"/>
+    <bean id="zomatoDelivery" class="com.NIT.LabTask12.service.ZomatoDelivery"/>
+    <bean id="restaurantDelivery" class="com.NIT.LabTask12.service.RestaurantDelivery"/>
+    <bean id="foodOrderService" class="com.NIT.LabTask12.manager.FoodOrderService"/>
+</beans>

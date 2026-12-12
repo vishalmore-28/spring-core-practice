@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Question 1: College -> List<Student> -->
+    <bean id="student1" class="com.NIT.LabTask7.model.Student">
+        <property name="studentId" value="11"/>
+        <property name="studentName" value="Vishal"/>
+        <property name="course" value="Java"/>
+        <property name="marks" value="78"/>
+    </bean>
+
+    <bean id="student2" class="com.NIT.LabTask7.model.Student">
+        <property name="studentId" value="12"/>
+        <property name="studentName" value="Rahul"/>
+        <property name="course" value="Java"/>
+        <property name="marks" value="89"/>
+    </bean>
+
+    <bean id="college" class="com.NIT.LabTask7.service.College">
+        <property name="students">
+            <list>
+                <ref bean="student1"/>
+                <ref bean="student2"/>
+            </list>
+        </property>
+    </bean>
+
+    <!-- Question 2: Company -> Set<Employee> -->
+    <bean id="employee1" class="com.NIT.LabTask7.model.Employee">
+        <property name="employeeId" value="11"/>
+        <property name="employeeName" value="Vishal"/>
+        <property name="department" value="Development"/>
+        <property name="salary" value="30000"/>
+    </bean>
+
+    <bean id="company" class="com.NIT.LabTask7.service.Company">
+        <property name="employees">
+            <set>
+                <ref bean="employee1"/>
+            </set>
+        </property>
+    </bean>
+
+    <!-- Question 3: ShoppingCart -> List<Product> -->
+    <bean id="product1" class="com.NIT.LabTask7.model.Product">
+        <property name="productId" value="11"/>
+        <property name="productName" value="Mobile"/>
+        <property name="category" value="Electronics"/>
+        <property name="price" value="25000"/>
+    </bean>
+
+    <bean id="shoppingCart" class="com.NIT.LabTask7.service.ShoppingCart">
+        <property name="products">
+            <list>
+                <ref bean="product1"/>
+            </list>
+        </property>
+    </bean>
+
+    <!-- Question 4: Hospital -> Map<Integer, Doctor> -->
+    <bean id="doctor1" class="com.NIT.LabTask7.model.Doctor">
+        <property name="doctorId" value="101"/>
+        <property name="doctorName" value="Rahul"/>
+        <property name="specialization" value="Cardiologist"/>
+        <property name="experience" value="10"/>
+    </bean>
+
+    <bean id="hospital" class="com.NIT.LabTask7.service.Hospital">
+        <property name="doctors">
+            <map>
+                <entry key="101" value-ref="doctor1"/>
+            </map>
+        </property>
+    </bean>
+
+    <!-- Question 5: TrainingInstitute -> Vector<Course> -->
+    <bean id="course1" class="com.NIT.LabTask7.model.Course">
+        <property name="courseId" value="101"/>
+        <property name="courseName" value="Java"/>
+        <property name="duration" value="6"/>
+        <property name="fees" value="25000.0"/>
+    </bean>
+
+    <bean id="trainingInstitute" class="com.NIT.LabTask7.service.TrainingInstitute">
+        <property name="courses">
+            <list>
+                <ref bean="course1"/>
+            </list>
+        </property>
+    </bean>
+</beans>

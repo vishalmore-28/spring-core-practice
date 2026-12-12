@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Question 1: SmartHome -->
+    <bean id="Task1" class="com.NIT.LabTask6.model.SmartHome">
+        <property name="devices">
+            <list>
+                <value>TV</value>
+                <value>AC</value>
+                <value>Light</value>
+                <value>Fan</value>
+            </list>
+        </property>
+        <property name="supportedModes">
+            <list>
+                <value>AUTO</value>
+                <value>MANUAL</value>
+                <value>SLEEP</value>
+                <value>ECO</value>
+            </list>
+        </property>
+        <property name="rooms">
+            <set>
+                <value>Living Room</value>
+                <value>Bedroom</value>
+                <value>Kitchen</value>
+                <value>Bathroom</value>
+            </set>
+        </property>
+        <property name="deviceLocations">
+            <map>
+                <entry key="TV" value="Living Room"/>
+                <entry key="AC" value="Bedroom"/>
+                <entry key="Light" value="Kitchen"/>
+                <entry key="Fan" value="Living Room"/>
+            </map>
+        </property>
+    </bean>
+
+    <!-- Question 2: Restaurant -->
+    <bean id="Task2" class="com.NIT.LabTask6.model.Restaurant">
+        <property name="menuItems">
+            <list>
+                <value>Paneer</value>
+                <value>Dal</value>
+                <value>Rice</value>
+            </list>
+        </property>
+        <property name="availableCuisines">
+            <set>
+                <value>South Indian</value>
+                <value>Maharashtrian</value>
+                <value>Gujarati</value>
+            </set>
+        </property>
+        <property name="itemPrices">
+            <map>
+                <entry key="Paneer" value="190"/>
+                <entry key="Dal" value="150"/>
+                <entry key="Rice" value="120"/>
+            </map>
+        </property>
+        <property name="deliveryAreas">
+            <list>
+                <value>SR Nagar</value>
+                <value>Ameerpet</value>
+                <value>Hi-Tech</value>
+            </list>
+        </property>
+    </bean>
+
+    <!-- Question 3: RailwayCoach -->
+    <bean id="Task3" class="com.NIT.LabTask6.model.RailwayCoach">
+        <property name="passengers">
+            <list>
+                <value>Vaibhav</value>
+                <value>Arjun</value>
+                <value>Krishna</value>
+            </list>
+        </property>
+        <property name="facilities">
+            <list>
+                <value>AC Seat</value>
+                <value>Lunch</value>
+                <value>Good Staff</value>
+            </list>
+        </property>
+        <property name="reservedSeats">
+            <set>
+                <value>U18</value>
+                <value>L17</value>
+                <value>L16</value>
+            </set>
+        </property>
+        <property name="coachTypes">
+            <set>
+                <value>AC</value>
+                <value>Sleeper</value>
+                <value>General</value>
+            </set>
+        </property>
+        <property name="seatPassengers">
+            <map>
+                <entry key="Vaibhav" value="U18"/>
+                <entry key="Arjun" value="L17"/>
+                <entry key="Krishna" value="L16"/>
+            </map>
+        </property>
+    </bean>
+
+    <!-- Question 4: GamingTournament -->
+    <bean id="Task4" class="com.NIT.LabTask6.model.GamingTournament">
+        <property name="players">
+            <list>
+                <value>Abhi</value>
+                <value>Shiv</value>
+                <value>Ravi</value>
+            </list>
+        </property>
+        <property name="gameModes">
+            <list>
+                <value>Easy</value>
+                <value>Medium</value>
+                <value>Hard</value>
+            </list>
+        </property>
+        <property name="teams">
+            <set>
+                <value>Team A</value>
+                <value>Team B</value>
+                <value>Team C</value>
+            </set>
+        </property>
+        <property name="prizes">
+            <list>
+                <value>25000</value>
+                <value>20000</value>
+                <value>15000</value>
+            </list>
+        </property>
+        <property name="teamScores">
+            <map>
+                <entry key="Team A" value="100"/>
+                <entry key="Team B" value="70"/>
+                <entry key="Team C" value="50"/>
+            </map>
+        </property>
+    </bean>
+
+    <!-- Question 5: SpaceMission -->
+    <bean id="Task5" class="com.NIT.LabTask6.model.SpaceMission">
+        <property name="crewMembers">
+            <list>
+                <value>Abhi</value>
+                <value>Raj</value>
+                <value>Arjun</value>
+            </list>
+        </property>
+        <property name="equipment">
+            <list>
+                <value>Oxygen Tank</value>
+                <value>Space Suit</value>
+                <value>Communication System</value>
+                <value>Navigation System</value>
+            </list>
+        </property>
+        <property name="missionStages">
+            <list>
+                <value>Launch</value>
+                <value>Orbit</value>
+                <value>Research</value>
+                <value>Return</value>
+            </list>
+        </property>
+        <property name="researchAreas">
+            <set>
+                <value>Physics</value>
+                <value>Astronomy</value>
+                <value>Biology</value>
+                <value>Geology</value>
+            </set>
+        </property>
+        <property name="emergencyProtocols">
+            <set>
+                <value>Fire Emergency</value>
+                <value>Oxygen Failure</value>
+                <value>Engine Failure</value>
+                <value>Communication Loss</value>
+            </set>
+        </property>
+        <property name="crewRoles">
+            <map>
+                <entry key="Abhi" value="Commander"/>
+                <entry key="Raj" value="Pilot"/>
+                <entry key="Arjun" value="Scientist"/>
+            </map>
+        </property>
+    </bean>
+</beans>

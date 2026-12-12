@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Question 1: Prototype-scoped FoodOrder -->
+    <bean id="foodOrder" class="com.NIT.LabTask8.model.FoodOrder" scope="prototype"/>
+
+    <!-- Question 2: Prototype-scoped MovieTicket -->
+    <bean id="movieTicket" class="com.NIT.LabTask8.model.MovieTicket" scope="prototype"/>
+
+    <!-- Question 3: Prototype-scoped ProductOrder -->
+    <bean id="productOrder" class="com.NIT.LabTask8.model.ProductOrder" scope="prototype"/>
+</beans>
