@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Hybrid Employee (Constructor + Setter List<Project>) -->
+    <bean id="manager" class="com.NIT.Exam2.model.Manager">
+        <property name="managerId" value="10"/>
+        <property name="managerName" value="Arun"/>
+    </bean>
+
+    <bean id="project1" class="com.NIT.Exam2.model.Project">
+        <property name="projectId" value="101"/>
+        <property name="projectName" value="Order Portal"/>
+        <property name="technology" value="Spring Core"/>
+    </bean>
+
+    <bean id="project2" class="com.NIT.Exam2.model.Project">
+        <property name="projectId" value="102"/>
+        <property name="projectName" value="Billing Engine"/>
+        <property name="technology" value="Java 17"/>
+    </bean>
+
+    <bean id="employee" class="com.NIT.Exam2.model.Employee">
+        <constructor-arg value="123"/>
+        <constructor-arg value="Vishal"/>
+        <constructor-arg value="Java Developer"/>
+        <constructor-arg ref="manager"/>
+        <property name="projects">
+            <list>
+                <ref bean="project1"/>
+                <ref bean="project2"/>
+            </list>
+        </property>
+    </bean>
+
+    <!-- Course with Set<String> -->
+    <bean id="course" class="com.NIT.Exam2.model.Course">
+        <property name="courseId" value="CRS-101"/>
+        <property name="courseName" value="Spring &amp; Microservices"/>
+        <property name="trainerName" value="Prashant Sir"/>
+        <property name="topics">
+            <set>
+                <value>IoC Container</value>
+                <value>Autowiring</value>
+                <value>Bean Scopes</value>
+            </set>
+        </property>
+    </bean>
+
+    <!-- Prototype-scoped beans -->
+    <bean id="order" class="com.NIT.Exam2.model.Order" scope="prototype"/>
+    <bean id="cab" class="com.NIT.Exam2.model.Cab" scope="prototype"/>
+</beans>

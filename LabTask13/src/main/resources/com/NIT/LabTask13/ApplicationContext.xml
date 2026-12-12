@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+           http://www.springframework.org/schema/beans
+           https://www.springframework.org/schema/beans/spring-beans.xsd
+           http://www.springframework.org/schema/context
+           https://www.springframework.org/schema/context/spring-context.xsd">
+
+    <context:component-scan base-package="com.NIT.LabTask13"/>
+
+    <bean id="foodOrder" class="com.NIT.LabTask13.manager.FoodOrder"/>
+    <bean id="patientRecord" class="com.NIT.LabTask13.manager.PatientRecord"/>
+    <bean id="onlineCourse" class="com.NIT.LabTask13.manager.OnlineCourse"/>
+    <bean id="smartHomeController" class="com.NIT.LabTask13.manager.SmartHomeController"/>
+    <bean id="railwayReservation" class="com.NIT.LabTask13.manager.RailwayReservation"/>
+</beans>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Constructor Injection -->
+    <bean id="product" class="com.NIT.Exam1.model.Product">
+        <constructor-arg value="PRD123"/>
+        <constructor-arg value="Mobile"/>
+        <constructor-arg value="12500.0"/>
+    </bean>
+
+    <!-- Setter Injection -->
+    <bean id="employee" class="com.NIT.Exam1.model.Employee">
+        <property name="employeeId" value="EMP123"/>
+        <property name="employeeName" value="Vishal"/>
+        <property name="department" value="Java"/>
+    </bean>
+
+    <!-- Autowire byType: Engine injected into Car -->
+    <bean id="engine" class="com.NIT.Exam1.model.Engine">
+        <property name="engineNumber" value="ENG-V8-123"/>
+        <property name="engineType" value="V8"/>
+    </bean>
+
+    <bean id="car" class="com.NIT.Exam1.model.Car" autowire="byType">
+        <property name="carName" value="BMW"/>
+    </bean>
+
+    <!-- Autowire byName: battery bean matches setBattery(Battery) -->
+    <bean id="battery" class="com.NIT.Exam1.model.Battery">
+        <property name="batteryCapacity" value="5000 mAh"/>
+        <property name="batteryType" value="Lithium"/>
+    </bean>
+
+    <bean id="mobile" class="com.NIT.Exam1.model.Mobile" autowire="byName">
+        <property name="mobileName" value="Samsung"/>
+    </bean>
+</beans>

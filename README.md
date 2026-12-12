@@ -18,3 +18,10 @@ A structured collection of Spring Core labs, IoC container exercises, dependency
 | Day 11 | [LabTask10](./LabTask10) | Spring Core `@PropertySource` & `@Value` External Configuration |
 | Day 12 | [LabTask11](./LabTask11) | Spring Core XML `<context:property-placeholder>` & `@Value` |
 | Day 13 | [LabTask12](./LabTask12) | Spring Core `@Autowired` & `@Qualifier` Strategy Selection |
+| Day 14 | [LabTask13](./LabTask13) | Spring Core Component Scan (`@Service`, `@Component`, `@Autowired`, `@Qualifier`) |
+| Day 15 | [LabTask14](./LabTask14) | Spring Core `@Primary` vs `@Qualifier` Disambiguation |
+| Day 16 | [Demo](./Demo) | Core Java BankAccount & Custom RuntimeException Handling |
+| Day 17 | [ClassTask](./ClassTask) | Spring Core Java `@Configuration`, `@PropertySources` & `Environment` |
+| Day 18 | [Exam1](./Exam1) | Spring Core Exam 1: Constructor, Setter & XML Autowiring (`byType` & `byName`) |
+| Day 19 | [Exam2](./Exam2) | Spring Core Exam 2: Hybrid DI, Object Collections & Prototype Scopes |
+| Day 20 | [Exam3](./Exam3) | Spring Core Exam 3: Component Scan, `@Qualifier` & Runner Orchestration |
